@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: "CilentMicroservices"
+  cloud:
+    config:
+      enabled: false
+server:
+  port: 8001
+
+management:
+  health:
+    readiness-state:
+      #application ready for network traffic
+      enabled: true
+    liveness-state:
+      #application is alive or not
+      enabled: true
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      #production : ROLE_ADMIN and AUTHENTICATED
+  info:
+    env:
+      enabled: true
+    #identify the microservices name using premauthus , micrometer
+  metrics:
+    tags:
+      application: ${spring.application.name}
+info:
+  app:
+    name: "PaperFlite Assignment"
+    description: "Paper Flite Microservices Assignment About Redis RateLimiter"
+    version: "1.0.0"
