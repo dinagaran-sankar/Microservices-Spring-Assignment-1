@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: "CilentMicroservices"
+  cloud:
+    config:
+      enabled:
+server:
+  port: 8091

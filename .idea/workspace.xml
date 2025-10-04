@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1ae9b8d1-9a86-4885-8011-bc20f0dfc40c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/.idea/JAVA 8 Practice.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/MapValues.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/Candidate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/FindNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/Intersection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/InterviewCall.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/StringPracticeUsingThread.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/Anagram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/AnotherInterview.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/AtomicKey.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/CallableDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/DefaultInterview.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/DefaultInterview2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/DefaultInterviewMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/DefaultOverloadInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/DefaultOverloadInterfaceMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/FlatMapTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/Interview.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/MapUsingDistinct.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/MapUsingRemoveDuplicateValue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/MapUsingSorting.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/OtherJavaAnagram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/RunnableDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/StaticClassMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/StaticInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/StringBuffervsStringBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/StringFinalClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/Voilatile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java/test/mapUsingNonRepeatedCharacter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/AnagramMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/EmployeeMaxValue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/FibanocciSeries.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/FlatMapClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/HackerObj.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/ListOfWordsVowels.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/MapCountDuplicateValues.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/MapUsingRemoveRepeatedIntegerCharacter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/MapUsingRepeatedCharacters.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/MapUsingSortingList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/MapusingCountDuplicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/MapusingSortingInteger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/MapusingremoverepeatedCharacterString.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Notes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Palindrome.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Pattern/ArrayStream.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Pattern/HalfPyramidleftaligned.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Pattern/NumberTrianglePattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Pattern/SequencePattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Session.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/Sessionusingjava8.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/SumOfInteger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/largestelement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/mapUsingremoverepatedCharacterusinglist.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/mapsortusingobj.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/main/primeNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/java8/practice/StringHighestlength.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/practice/AnagarmOther.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/practice/AnagramTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/practice/FlatMap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/com/practice/mapUsingSorting.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA 8 Practice/out/production/JAVA 8 Practice/.idea/JAVA 8 Practice.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java 8 Test/Java 8 Test.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java 8 basic practice/Java 8 basic practice.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices API Composite Pattern/.idea/Microservices API Composite Pattern.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Cheography Saga Pattern/.idea/Microservices Cheography Saga Pattern.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Cheography Saga Pattern/Accounts/src/main/java/com/easyBank/Accounts/Accounts/Function/AccountFunction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Cheography Saga Pattern/BOM/common/src/main/java/com/demo/common/DTO/MobileNumberDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Cheography Saga Pattern/Cards/src/main/java/com/easybank/Cards/Function/CardFunction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Cheography Saga Pattern/Loans/src/main/java/com/easybank/loans/Function/LoansFunction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Cheography Saga Pattern/customer/src/main/java/com/microservices/customer/Functions/CustomerFunction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Docker Project/.idea/Microservices Docker Project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Gateway Server/.idea/Microservices Gateway Server.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Logs server/.idea/Microservices Logs server.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Materialize View Pattern/.idea/Microservices Materialize View Pattern.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Materialize View Pattern/BOM/common/src/main/java/com/demo/common/Config/AxonServerConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Materialize View Pattern/BOM/common/src/main/java/com/demo/common/Event/AccountDataChangeEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Materialize View Pattern/BOM/common/src/main/java/com/demo/common/Event/CardDataChangeEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Materialize View Pattern/BOM/common/src/main/java/com/demo/common/Event/CustomerDataChangeEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Materialize View Pattern/BOM/common/src/main/java/com/demo/common/Event/LoanDataChangeEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/.idea/Microservices Orchestation Design Pattern.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Command/RollbackAccountMobileNumberCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Command/RollbackCardMobileNumberCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Command/RollbackCustomerMobileNumberCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Command/UpdateAccountMobileNumberCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Command/UpdateCardMobileNumberCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Command/UpdateCustomerMobileNumberCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Command/UpdateLoanMobileNumberCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Config/AxonServerConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/DTO/MobileNumberDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Event/RollbackedAccountMobileNumberEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Event/RollbackedCardMobileNumberEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Event/RollbackedCustomerMobileNumberEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Event/UpdatedAccountMobileNumberEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Event/UpdatedCardMobileNumberEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Event/UpdatedCustomerMobileNumberEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/BOM/common/src/main/java/com/demo/common/Event/UpdatedLoanMobileNumberEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/customer/src/main/java/com/microservices/customer/Query/FindCustomerQuerySagaPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Orchestation Design Pattern/customer/src/main/java/com/microservices/customer/Saga/UpdateCustomerMobileNumberUsingSaga.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Profiles Project_S6_CloudConfig/.idea/Microservices Profiles Project_S6_CloudConfig.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Resilency4j server/.idea/Microservices Resilency4j server.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Security/.idea/Microservices Security.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Workspace/.idea/Microservices Workspace.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Workspace/Accounts/.idea/Accounts.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Workspace/Cards/.idea/Cards.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices Workspace/Loans/.idea/Loans.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices new Section/.idea/Microservices new Section.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices_Async_Kafka_s14/.idea/Microservices_Async_Kafka_s14.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices_Async_eventmessages_s13/.idea/Microservices_Async_eventmessages_s13.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices_Config_S20/.idea/Microservices_Config_S20.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Microservices_MYSQL_project_S7_CloudConfig/.idea/Microservices_MYSQL_project_S7_CloudConfig.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security Social Login Changes/springsecurity/src/main/java/com/springsecurity/socialLogin/Controller/SecureController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security Social Login Changes/springsecurity/src/main/java/com/springsecurity/socialLogin/config.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security Social Login Changes/springsecurity/src/main/resources/static/secure.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/Entity/Authority.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/Entity/RegisterCustomerEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/Events/AuthenticationEvents.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/Events/AuthorizationEvents.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/OAuth2/KeyCloakOauth2Converter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/Repository/CustomerRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/SecurityConfig/BankProdSecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/SecurityConfig/BankSecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/SecurityConfig/CustomerUserRegisterSecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/SecurityConfig/CustomizeProdUsernamePasswordAuthenticationProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/SecurityConfig/CustomizeUsernamePasswordAuthenticationProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/SecurityExceptionHandling/CustomBasicAccessDeniedException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/SecurityExceptionHandling/CustomBasicAuthenticationEntryPoint.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/controller/AccountController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/controller/CardController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/controller/ContactController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/controller/LoanController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/controller/LoginController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/controller/RegisterCustomerController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/filter/CsrfCustomConfigFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/filter/JWTTokenGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/filter/JWTTokenValidator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/java/com/example/springsecurity/filter/RequestValidationFilterBefore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring Security/springsecurity01/src/main/resources/application_prod.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TestAnagram/TestAnagram.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="31aT6z90fBmNEHse34SCVCYpH16" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Intellij Workspace/Microservice PaperFlite Assignment&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.appearance&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1ae9b8d1-9a86-4885-8011-bc20f0dfc40c" name="Changes" comment="" />
+      <created>1755761013619</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755761013619</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/OrderServices/src/main/java/com/microservices/Assignment/OrderServices/OrderServicesApplication.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

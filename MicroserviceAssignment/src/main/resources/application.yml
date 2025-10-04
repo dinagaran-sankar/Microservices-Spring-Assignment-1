@@ -1,0 +1,52 @@
+spring:
+  application:
+    name: "PaperFliteAssignment"
+  cloud:
+    config:
+      enabled: false
+        #gateway routing config for another microservices
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: true
+              lower-case-service-id: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info,prometheus,metrics,loggers,gateway"
+  health:
+    readiness-state:
+      #application ready for network traffic
+      enabled: true
+    liveness-state:
+      #application is alive or not
+      enabled: true
+  endpoint:
+    gateway:
+      access: UNRESTRICTED
+    health:
+      probes:
+        enabled: true
+      #production : ROLE_ADMIN and AUTHENTICATED
+  info:
+    env:
+      enabled:
+    #identify the microservices name using premauthus , micrometer
+  metrics:
+    tags:
+      application: ${spring.application.name}
+info:
+  app:
+    name: "PaperFlite Assignment"
+    description: "Paper Flite Microservices Assignment About Redis RateLimiter"
+    version: "1.0.0"
+
+logging:
+  level:
+    com.microservices.assignment.ratelimiter.MicroserviceAssignment: DEBUG
+  pattern:
+    console: "%5p[${spring.application.name}],%green(%d{HH:mm:ss.SSS}) %blue(%-5level) %red([%thread]) %yellow(%logger{15}) - %msg%n"
+

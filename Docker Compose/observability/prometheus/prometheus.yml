@@ -1,0 +1,13 @@
+global:
+  scrape_interval: 5s
+  # metrics -> cpu usage and memory usage and response times- track things
+  # fetch metrics details from individual microservices within 5s
+  evaluation_interval: 5s
+  # show the metrics details in promethus dashboard within 5s
+
+scrape_configs:
+  - job_name: 'PaperFliteAssignment'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['PaperFliteAssignment:8080']
+        # docker compose service name specified name
